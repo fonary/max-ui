@@ -102,6 +102,15 @@ const App = () => (
 export default App;
 ```
 
+## Дизайн-система MAX UI
+
+Полное описание дизайн-системы — в документе [docs/DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md):
+
+- **Токены**: цветовые палитры (light/dark), размеры и скругления, spacing-шкала, типографика (iOS/Android)
+- **Компоненты**: Button, IconButton, Typography, Avatar, Cell*, Input, Select, Tabs, Counter, Snackbar, BottomSheet и др. со всеми вариантами
+- **Паттерны API**: `asChild`, `innerClassNames`, нейминг CSS-переменных (`--MaxUi-Скоуп__Элемент_Свойство`)
+- **Машинночитаемые токены**: [docs/design-tokens.json](docs/design-tokens.json) — сгенерированы из `src/styles/variables/*.scss`
+
 ## Компоненты библиотеки MAX UI
 
 Компоненты библиотеки MAX UI мимикрируют под нативные компоненты iOS и Android и умеют поддерживать светлую и тёмную темы оформления. Тема и платформа определяются автоматически в провайдере MAX UI, но могут быть переопределены через свойства `platform` (`'ios'` | `'android'`) и `colorScheme` (`'light'` | `'dark'`)
